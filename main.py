@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Futoshiki Blitz: fastest inequality grid solver.
+"""Futoshiki Blitz: fastest inequality grid solver (batch, stdin/stdout).
 
 Batch input: T puzzles, each 'N K', N rows of givens, K lines
 'r1 c1 r2 c2' meaning grid[r1][c1] < grid[r2][c2]. Unique solution.
@@ -12,7 +12,7 @@ then MRV branching on the smallest candidate set. Pure stdlib.
 """
 import sys
 
-sys.setrecursionlimit(10000)
+sys.setrecursionlimit(10000)  # deep MRV search on larger grids
 
 
 def solve(n, givens, ineqs):
